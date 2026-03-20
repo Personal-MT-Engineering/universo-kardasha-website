@@ -1,0 +1,437 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "universe": "Universe",
+    "music": "Music",
+    "content": "Content",
+    "contact": "Contact",
+    "shop": "Shop",
+    "language": "Language"
+  },
+  "hero": {
+    "title": "Karen Kardasha",
+    "subtitle": "Don't chase romance. Chase business.",
+    "cta": "Discover the Universe",
+    "scrollDown": "Scroll down"
+  },
+  "about": {
+    "sectionTitle": "About Karen",
+    "sectionSubtitle": "Meet the woman behind the Kardasha Universe",
+    "bio": "Karen Kardasha is a Brazilian content creator, entrepreneur, and artist who built an authentic digital empire. With millions of followers across multiple platforms, Karen combines entertainment, music, and business to create a unique universe.",
+    "bioExtended": "From viral social media content to the music stage, Karen proves you can be multifaceted and successful. Her motto — 'Don't chase romance. Chase business.' — reflects her philosophy of empowerment and independence.",
+    "highlights": {
+      "creator": "Content Creator",
+      "entrepreneur": "Entrepreneur",
+      "artist": "Music Artist",
+      "influencer": "Digital Influencer"
+    }
+  },
+  "stats": {
+    "sectionTitle": "Numbers That Impress",
+    "followers": "Followers",
+    "subscribers": "Subscribers",
+    "views": "Views",
+    "streams": "Streams",
+    "instagram": "Instagram",
+    "tiktok": "TikTok",
+    "youtube": "YouTube",
+    "spotify": "Spotify"
+  },
+  "universe": {
+    "sectionTitle": "The Kardasha Universe",
+    "sectionSubtitle": "Everything that makes up the Karen Kardasha world",
+    "music": {
+      "title": "Music",
+      "description": "Original releases with collabs that rock Brazil."
+    },
+    "content": {
+      "title": "Content",
+      "description": "Viral videos, trends, and pure entertainment."
+    },
+    "brand": {
+      "title": "Brand",
+      "description": "Exclusive products and strategic partnerships."
+    },
+    "community": {
+      "title": "Community",
+      "description": "Millions of fans connected through the Kardasha Universe."
+    }
+  },
+  "music": {
+    "sectionTitle": "Music",
+    "sectionSubtitle": "Listen to the latest releases",
+    "spotlightTitle": "Spotlight",
+    "listenNow": "Listen Now",
+    "watchVideo": "Watch Video",
+    "allPlatforms": "All Platforms",
+    "featuring": "feat.",
+    "newRelease": "New Release",
+    "releases": {
+      "daddyNoel": {
+        "title": "Daddy Noel",
+        "description": "The Christmas hit that went viral and conquered all of Brazil."
+      },
+      "amigaNaoJulga": {
+        "title": "Amiga Não Julga",
+        "description": "An explosive collab with Tati Zaqui celebrating friendship and female empowerment."
+      }
+    }
+  },
+  "shop": {
+    "sectionTitle": "Official Shop",
+    "sectionSubtitle": "Wear the Kardasha Universe",
+    "storeTitle": "Universo Kardasha Store",
+    "buyNow": "Buy Now",
+    "shopNow": "Shop Now",
+    "viewAll": "View All Products",
+    "currency": "$",
+    "addToCart": "Add to Cart",
+    "soldOut": "Sold Out",
+    "newArrival": "New Arrival"
+  },
+  "content": {
+    "sectionTitle": "Content",
+    "sectionSubtitle": "Follow everything on social media",
+    "latestVideos": "Latest Videos",
+    "latestPosts": "Latest Posts",
+    "followOn": "Follow on {{platform}}"
+  },
+  "contact": {
+    "sectionTitle": "Contact",
+    "sectionSubtitle": "Partnerships and business opportunities",
+    "form": {
+      "name": "Full Name",
+      "namePlaceholder": "Your full name",
+      "email": "Email",
+      "emailPlaceholder": "you@email.com",
+      "company": "Company",
+      "companyPlaceholder": "Your company name (optional)",
+      "inquiryType": "Inquiry Type",
+      "inquiryTypePlaceholder": "Select type",
+      "inquiryTypes": {
+        "brand": "Brand Partnership",
+        "music": "Music Collaboration",
+        "event": "Event / Appearance",
+        "press": "Press / Media",
+        "other": "Other"
+      },
+      "budget": "Estimated Budget",
+      "budgetPlaceholder": "Budget range (optional)",
+      "budgetRanges": {
+        "small": "Up to $2,000",
+        "medium": "$2,000 - $10,000",
+        "large": "$10,000 - $20,000",
+        "enterprise": "Above $20,000"
+      },
+      "message": "Message",
+      "messagePlaceholder": "Describe your proposal...",
+      "submit": "Submit Proposal",
+      "sending": "Sending...",
+      "success": "Message sent successfully! We'll be in touch soon.",
+      "error": "Error sending message. Please try again.",
+      "required": "This field is required",
+      "invalidEmail": "Invalid email"
+    },
+    "businessOnly": "Business and professional inquiries only.",
+    "responseTime": "Response time: up to 48 business hours."
+  },
+  "footer": {
+    "description": "Kardasha Universe — Entertainment, music, and business.",
+    "quickLinks": "Quick Links",
+    "socialMedia": "Social Media",
+    "legal": "Legal",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "copyright": "© {{year}} Universo Kardasha. All rights reserved.",
+    "madeWith": "Made with 💛 in Brazil"
+  },
+  "newsletter": {
+    "title": "Stay in the Loop",
+    "boldTitle": "Join the universe, fool!",
+    "subtitle": "Subscribe for exclusive news from the Kardasha Universe.",
+    "emailPlaceholder": "Your best email",
+    "subscribe": "Subscribe",
+    "subscribing": "Subscribing...",
+    "success": "Successfully subscribed!",
+    "error": "Error subscribing. Please try again.",
+    "privacy": "We respect your privacy. Unsubscribe anytime."
+  },
+  "notFound": {
+    "title": "404",
+    "subtitle": "Page Not Found",
+    "description": "Oops! Looks like this page left the Kardasha Universe.",
+    "backHome": "Back to Home"
+  },
+  "cookieConsent": {
+    "message": "We use cookies to improve your experience on the site.",
+    "accept": "Accept",
+    "decline": "Decline",
+    "learnMore": "Learn More"
+  },
+  "loading": {
+    "text": "Loading...",
+    "pleaseWait": "Please wait..."
+  },
+  "common": {
+    "readMore": "Read More",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "share": "Share",
+    "download": "Download"
+  },
+  "aboutPage": {
+    "hero": {
+      "title": "About Karen Kardasha",
+      "subtitle": "From Bauru to Hollywood to 6 million followers — the story of a creator who rewrote the rules."
+    },
+    "story": {
+      "title": "Karen's Story"
+    },
+    "timeline": {
+      "birth": {
+        "title": "Born in Bauru, Brazil",
+        "description": "Renato Shippee is born on December 3, 1988 in Bauru, São Paulo, Brazil — a creative spirit from the very start."
+      },
+      "la": {
+        "title": "Moves to Los Angeles",
+        "description": "In January 2017, Renato makes the bold move to LA to pursue acting and entertainment, leaving everything behind for a dream."
+      },
+      "acting": {
+        "title": "Hollywood Acting Roles",
+        "description": "Lands roles in Dance of Vengeance, appears in Camila Cabello's iconic 'Havana' music video, and joins the cast of American Crime Story: The Assassination of Gianni Versace."
+      },
+      "album": {
+        "title": "5th Element Album",
+        "description": "Releases the debut album '5th Element' — a fusion of pop, Latin, and electronic sounds that showcases Renato's musical versatility."
+      },
+      "karen": {
+        "title": "Karen Kardasha Is Born",
+        "description": "In October 2020, Karen Kardasha emerges on Instagram — a bold, hilarious, and unapologetically glamorous alter ego that immediately captures attention."
+      },
+      "viral": {
+        "title": "Viral Growth to 6M Followers",
+        "description": "Karen's unique blend of comedy, empowerment, and unfiltered advice goes viral, skyrocketing to over 6 million followers across platforms."
+      },
+      "music": {
+        "title": "Music Releases",
+        "description": "Karen enters the music scene with original releases including 'Daddy Noel' and collabs with artists like Tati Zaqui, blending humor with genuine artistry."
+      },
+      "brand": {
+        "title": "Universo Kardasha Brand",
+        "description": "The Universo Kardasha brand launches — merch, partnerships, and a growing empire that turns viral fame into a real business."
+      }
+    },
+    "philosophy": {
+      "title": "The Philosophy",
+      "p1": "Behind the humor about 'landing a millionaire' lies a genuine message of empowerment. Karen teaches her audience to recognize toxic relationships, understand their own self-worth, and pursue financial independence on their own terms.",
+      "p2": "What looks like comedy on the surface is actually a masterclass in self-respect. Every joke, every skit, every viral moment carries an underlying message: you deserve better, and you can build it yourself.",
+      "quote": "Don't chase romance. Chase business."
+    },
+    "creator": {
+      "title": "Character vs Creator",
+      "subtitle": "Karen Kardasha is more than a character — she's an extension of her creator's artistry and vision.",
+      "renato": "Renato Shippee is an actor, musician, and content creator from Bauru, Brazil. With roles in Hollywood productions, a debut album, and years of creative work, Renato brings genuine talent and artistic depth to everything he creates.",
+      "karen": "Karen Kardasha is not just a character — she's Renato's alter ego, a persona that channels his creativity, humor, and message of empowerment into a larger-than-life digital presence that resonates with millions."
+    },
+    "todd": {
+      "label": "Expanding the Universe",
+      "description": "Meet Todd Kardasha — another character in the ever-growing Kardasha Universe. Todd brings his own flavor of comedy and chaos to the family. Follow along as the universe expands."
+    }
+  },
+  "musicPage": {
+    "hero": {
+      "title": "Music",
+      "subtitle": "Listen to the sounds of the Kardasha Universe"
+    },
+    "featured": {
+      "badge": "Featured Release",
+      "title": "Amiga Não Julga",
+      "description": "An explosive collaboration with Tati Zaqui and Renato Shippee celebrating friendship, empowerment, and living life on your own terms. The anthem that took Brazil by storm."
+    },
+    "discographyTitle": "Discography",
+    "discographySubtitle": "Explore all releases from the Kardasha Universe",
+    "discography": {
+      "amigaNaoJulga": {
+        "title": "Amiga Não Julga",
+        "description": "The friendship anthem with Tati Zaqui."
+      },
+      "daddyNoel": {
+        "title": "Daddy Noel",
+        "description": "The Christmas hit that conquered Brazil."
+      },
+      "single3": {
+        "title": "Trouxa Demais",
+        "description": "A bold single about knowing your worth."
+      },
+      "single4": {
+        "title": "Rica e Poderosa",
+        "description": "The empowerment anthem for the Kardasha Universe."
+      }
+    },
+    "videosTitle": "Music Videos",
+    "videosSubtitle": "Watch the visual side of Karen Kardasha's music",
+    "videos": {
+      "amigaNaoJulga": "Amiga Não Julga — Official Video",
+      "daddyNoel": "Daddy Noel — Official Video",
+      "behindTheScenes": "Behind the Scenes"
+    }
+  },
+  "contentPage": {
+    "hero": {
+      "title": "Content",
+      "subtitle": "Explore the full Karen Kardasha content universe"
+    },
+    "videoGallery": {
+      "title": "Video Gallery",
+      "subtitle": "Watch the best content from Karen Kardasha"
+    },
+    "categories": {
+      "all": "All",
+      "advice": "Advice",
+      "comedy": "Comedy",
+      "music": "Music",
+      "interviews": "Interviews"
+    },
+    "videos": {
+      "v1": "How to Spot a Trouxa",
+      "v2": "Karen Goes Shopping",
+      "v3": "Amiga Não Julga — Live",
+      "v4": "Inteligência Ltda. Interview",
+      "v5": "Date Night Disasters",
+      "v6": "Self-Worth Masterclass",
+      "v7": "Daddy Noel — Acoustic",
+      "v8": "Podcast Highlights"
+    },
+    "podcastSection": {
+      "title": "Podcasts",
+      "subtitle": "Karen Kardasha on the mic — interviews, conversations, and chaos"
+    },
+    "podcasts": {
+      "inteligencia": {
+        "title": "Inteligência Ltda. — Ep. 586",
+        "description": "Karen Kardasha sits down with Inteligência Ltda. for an unforgettable episode full of laughs, life advice, and the truth about the Kardasha Universe."
+      },
+      "podcast2": {
+        "title": "PodPah — Special Guest",
+        "description": "Karen takes over PodPah with her unfiltered personality and hilarious takes on life, love, and business."
+      },
+      "podcast3": {
+        "title": "Venus Podcast — Full Episode",
+        "description": "An intimate conversation about empowerment, self-worth, and what it means to build a brand from nothing."
+      }
+    },
+    "pressSection": {
+      "title": "In the Press",
+      "subtitle": "Media coverage and features about Karen Kardasha"
+    },
+    "press": {
+      "metropoles": "Karen Kardasha: the digital phenomenon conquering millions",
+      "jornalBrasilia": "From Bauru to Hollywood: the rise of Karen Kardasha",
+      "popMais": "Karen Kardasha launches new single that's already going viral",
+      "popline": "Karen Kardasha and Tati Zaqui team up for explosive collab",
+      "dci": "How Karen Kardasha turned social media into a business empire",
+      "ladoA": "The empowerment message behind Karen Kardasha's humor"
+    },
+    "socialFeed": {
+      "title": "Social Feed",
+      "subtitle": "Follow Karen Kardasha on Instagram for daily content"
+    }
+  },
+  "contactPage": {
+    "hero": {
+      "title": "Contact",
+      "subtitle": "Partnerships, press, and business opportunities"
+    },
+    "formSection": {
+      "title": "Send a Proposal"
+    },
+    "budgetRanges": {
+      "under1k": "Under $1,000",
+      "1k5k": "$1,000 — $5,000",
+      "5k10k": "$5,000 — $10,000",
+      "10kPlus": "$10,000+"
+    },
+    "socialSection": {
+      "title": "Connect With Karen"
+    },
+    "location": {
+      "title": "Location",
+      "description": "Based in Los Angeles, USA & Brazil"
+    },
+    "faqSection": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Everything you need to know about the Kardasha Universe"
+    },
+    "faq": {
+      "q1": "Is Karen Kardasha a real person?",
+      "a1": "Karen Kardasha is a character created and performed by Renato Shippee — an actor, musician, and content creator from Bauru, Brazil. Karen is an alter ego that channels humor, empowerment, and unapologetic glamour.",
+      "q2": "How can I book Karen for an event?",
+      "a2": "Fill out the contact form above with details about your event, date, location, and budget. Our team will review your proposal and get back to you within 48 business hours.",
+      "q3": "Where can I buy merchandise?",
+      "a3": "Visit the Universo Kardasha section of this website to browse the full product catalog, including apparel, accessories, and drinkware. All products are available through our official store.",
+      "q4": "How do I collaborate with Karen Kardasha?",
+      "a4": "We're open to brand partnerships, music collaborations, media appearances, and creative projects. Submit a detailed proposal through the contact form and our team will evaluate the opportunity."
+    }
+  },
+  "notFoundPage": {
+    "karenMessage": "Essa página não existe, trouxa! Volte para o universo.",
+    "cta": "Voltar ao Início"
+  },
+  "universoPage": {
+    "hero": {
+      "tagline": "Entertainment, empowerment, and style — the brand empire built by Karen Kardasha."
+    },
+    "values": {
+      "title": "Brand Values",
+      "empowerment": {
+        "title": "Empowerment",
+        "description": "Inspiring confidence and independence in every follower."
+      },
+      "humor": {
+        "title": "Humor",
+        "description": "Making people laugh while delivering real messages."
+      },
+      "independence": {
+        "title": "Independence",
+        "description": "Building your own empire, on your own terms."
+      },
+      "glamour": {
+        "title": "Glamour",
+        "description": "Living life unapologetically bold and beautiful."
+      },
+      "authenticity": {
+        "title": "Authenticity",
+        "description": "Keeping it real — no filters, no fakeness."
+      }
+    },
+    "catalog": {
+      "title": "Product Catalog",
+      "subtitle": "Official Universo Kardasha merchandise — wear the universe."
+    },
+    "filters": {
+      "all": "All",
+      "apparel": "Apparel",
+      "accessories": "Accessories",
+      "drinkware": "Drinkware"
+    },
+    "products": {
+      "joggers": "All-Over Print Joggers",
+      "iphoneCases": "iPhone Cases",
+      "jerseys": "Team Jerseys",
+      "hoodies": "Pullover Hoodies",
+      "leggings": "Leggings",
+      "bucketHats": "Bucket Hats",
+      "wineTumblers": "Wine Tumblers",
+      "crewnecks": "Crewneck Sweatshirts",
+      "cropHoodies": "Women's Crop Hoodies"
+    },
+    "business": {
+      "title": "Want to Collaborate?",
+      "description": "We're open to brand partnerships, collaborations, and business opportunities. Let's build something amazing together.",
+      "cta": "Get in Touch"
+    }
+  }
+}
